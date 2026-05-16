@@ -1,0 +1,14 @@
+C:\Users\kubra\source\repos\TemsilciOrnegi\TemsilciOrnegi\bin\Debug\net10.0\TemsilciOrnegi.exe
+C:\Users\kubra\source\repos\TemsilciOrnegi\TemsilciOrnegi\bin\Debug\net10.0\TemsilciOrnegi.deps.json
+C:\Users\kubra\source\repos\TemsilciOrnegi\TemsilciOrnegi\bin\Debug\net10.0\TemsilciOrnegi.runtimeconfig.json
+C:\Users\kubra\source\repos\TemsilciOrnegi\TemsilciOrnegi\bin\Debug\net10.0\TemsilciOrnegi.dll
+C:\Users\kubra\source\repos\TemsilciOrnegi\TemsilciOrnegi\bin\Debug\net10.0\TemsilciOrnegi.pdb
+C:\Users\kubra\source\repos\TemsilciOrnegi\TemsilciOrnegi\obj\Debug\net10.0\TemsilciOrnegi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kubra\source\repos\TemsilciOrnegi\TemsilciOrnegi\obj\Debug\net10.0\TemsilciOrnegi.AssemblyInfoInputs.cache
+C:\Users\kubra\source\repos\TemsilciOrnegi\TemsilciOrnegi\obj\Debug\net10.0\TemsilciOrnegi.AssemblyInfo.cs
+C:\Users\kubra\source\repos\TemsilciOrnegi\TemsilciOrnegi\obj\Debug\net10.0\TemsilciOrnegi.csproj.CoreCompileInputs.cache
+C:\Users\kubra\source\repos\TemsilciOrnegi\TemsilciOrnegi\obj\Debug\net10.0\TemsilciOrnegi.dll
+C:\Users\kubra\source\repos\TemsilciOrnegi\TemsilciOrnegi\obj\Debug\net10.0\refint\TemsilciOrnegi.dll
+C:\Users\kubra\source\repos\TemsilciOrnegi\TemsilciOrnegi\obj\Debug\net10.0\TemsilciOrnegi.pdb
+C:\Users\kubra\source\repos\TemsilciOrnegi\TemsilciOrnegi\obj\Debug\net10.0\TemsilciOrnegi.genruntimeconfig.cache
+C:\Users\kubra\source\repos\TemsilciOrnegi\TemsilciOrnegi\obj\Debug\net10.0\ref\TemsilciOrnegi.dll

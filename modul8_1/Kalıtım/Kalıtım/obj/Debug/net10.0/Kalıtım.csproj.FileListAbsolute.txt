@@ -1,0 +1,14 @@
+C:\Users\kubra\source\repos\Kalıtım\Kalıtım\bin\Debug\net10.0\Kalıtım.exe
+C:\Users\kubra\source\repos\Kalıtım\Kalıtım\bin\Debug\net10.0\Kalıtım.deps.json
+C:\Users\kubra\source\repos\Kalıtım\Kalıtım\bin\Debug\net10.0\Kalıtım.runtimeconfig.json
+C:\Users\kubra\source\repos\Kalıtım\Kalıtım\bin\Debug\net10.0\Kalıtım.dll
+C:\Users\kubra\source\repos\Kalıtım\Kalıtım\bin\Debug\net10.0\Kalıtım.pdb
+C:\Users\kubra\source\repos\Kalıtım\Kalıtım\obj\Debug\net10.0\Kalıtım.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kubra\source\repos\Kalıtım\Kalıtım\obj\Debug\net10.0\Kalıtım.AssemblyInfoInputs.cache
+C:\Users\kubra\source\repos\Kalıtım\Kalıtım\obj\Debug\net10.0\Kalıtım.AssemblyInfo.cs
+C:\Users\kubra\source\repos\Kalıtım\Kalıtım\obj\Debug\net10.0\Kalıtım.csproj.CoreCompileInputs.cache
+C:\Users\kubra\source\repos\Kalıtım\Kalıtım\obj\Debug\net10.0\Kalıtım.dll
+C:\Users\kubra\source\repos\Kalıtım\Kalıtım\obj\Debug\net10.0\refint\Kalıtım.dll
+C:\Users\kubra\source\repos\Kalıtım\Kalıtım\obj\Debug\net10.0\Kalıtım.pdb
+C:\Users\kubra\source\repos\Kalıtım\Kalıtım\obj\Debug\net10.0\Kalıtım.genruntimeconfig.cache
+C:\Users\kubra\source\repos\Kalıtım\Kalıtım\obj\Debug\net10.0\ref\Kalıtım.dll

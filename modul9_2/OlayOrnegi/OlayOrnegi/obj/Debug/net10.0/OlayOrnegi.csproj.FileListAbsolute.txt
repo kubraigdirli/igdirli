@@ -1,0 +1,14 @@
+C:\Users\kubra\source\repos\OlayOrnegi\OlayOrnegi\bin\Debug\net10.0\OlayOrnegi.exe
+C:\Users\kubra\source\repos\OlayOrnegi\OlayOrnegi\bin\Debug\net10.0\OlayOrnegi.deps.json
+C:\Users\kubra\source\repos\OlayOrnegi\OlayOrnegi\bin\Debug\net10.0\OlayOrnegi.runtimeconfig.json
+C:\Users\kubra\source\repos\OlayOrnegi\OlayOrnegi\bin\Debug\net10.0\OlayOrnegi.dll
+C:\Users\kubra\source\repos\OlayOrnegi\OlayOrnegi\bin\Debug\net10.0\OlayOrnegi.pdb
+C:\Users\kubra\source\repos\OlayOrnegi\OlayOrnegi\obj\Debug\net10.0\OlayOrnegi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kubra\source\repos\OlayOrnegi\OlayOrnegi\obj\Debug\net10.0\OlayOrnegi.AssemblyInfoInputs.cache
+C:\Users\kubra\source\repos\OlayOrnegi\OlayOrnegi\obj\Debug\net10.0\OlayOrnegi.AssemblyInfo.cs
+C:\Users\kubra\source\repos\OlayOrnegi\OlayOrnegi\obj\Debug\net10.0\OlayOrnegi.csproj.CoreCompileInputs.cache
+C:\Users\kubra\source\repos\OlayOrnegi\OlayOrnegi\obj\Debug\net10.0\OlayOrnegi.dll
+C:\Users\kubra\source\repos\OlayOrnegi\OlayOrnegi\obj\Debug\net10.0\refint\OlayOrnegi.dll
+C:\Users\kubra\source\repos\OlayOrnegi\OlayOrnegi\obj\Debug\net10.0\OlayOrnegi.pdb
+C:\Users\kubra\source\repos\OlayOrnegi\OlayOrnegi\obj\Debug\net10.0\OlayOrnegi.genruntimeconfig.cache
+C:\Users\kubra\source\repos\OlayOrnegi\OlayOrnegi\obj\Debug\net10.0\ref\OlayOrnegi.dll

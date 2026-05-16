@@ -1,0 +1,14 @@
+C:\Users\kubra\source\repos\ParamsOrnek\ParamsOrnek\bin\Debug\net10.0\ParamsOrnek.exe
+C:\Users\kubra\source\repos\ParamsOrnek\ParamsOrnek\bin\Debug\net10.0\ParamsOrnek.deps.json
+C:\Users\kubra\source\repos\ParamsOrnek\ParamsOrnek\bin\Debug\net10.0\ParamsOrnek.runtimeconfig.json
+C:\Users\kubra\source\repos\ParamsOrnek\ParamsOrnek\bin\Debug\net10.0\ParamsOrnek.dll
+C:\Users\kubra\source\repos\ParamsOrnek\ParamsOrnek\bin\Debug\net10.0\ParamsOrnek.pdb
+C:\Users\kubra\source\repos\ParamsOrnek\ParamsOrnek\obj\Debug\net10.0\ParamsOrnek.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kubra\source\repos\ParamsOrnek\ParamsOrnek\obj\Debug\net10.0\ParamsOrnek.AssemblyInfoInputs.cache
+C:\Users\kubra\source\repos\ParamsOrnek\ParamsOrnek\obj\Debug\net10.0\ParamsOrnek.AssemblyInfo.cs
+C:\Users\kubra\source\repos\ParamsOrnek\ParamsOrnek\obj\Debug\net10.0\ParamsOrnek.csproj.CoreCompileInputs.cache
+C:\Users\kubra\source\repos\ParamsOrnek\ParamsOrnek\obj\Debug\net10.0\ParamsOrnek.dll
+C:\Users\kubra\source\repos\ParamsOrnek\ParamsOrnek\obj\Debug\net10.0\refint\ParamsOrnek.dll
+C:\Users\kubra\source\repos\ParamsOrnek\ParamsOrnek\obj\Debug\net10.0\ParamsOrnek.pdb
+C:\Users\kubra\source\repos\ParamsOrnek\ParamsOrnek\obj\Debug\net10.0\ParamsOrnek.genruntimeconfig.cache
+C:\Users\kubra\source\repos\ParamsOrnek\ParamsOrnek\obj\Debug\net10.0\ref\ParamsOrnek.dll

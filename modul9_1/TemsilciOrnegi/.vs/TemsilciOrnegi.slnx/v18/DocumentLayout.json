@@ -1,0 +1,55 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kubra\\source\\repos\\TemsilciOrnegi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1ED0ABFA-73B1-4AA9-9DBD-FD6C0AC84647}|TemsilciOrnegi\\TemsilciOrnegi.csproj|c:\\users\\kubra\\source\\repos\\temsilciornegi\\temsilciornegi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ED0ABFA-73B1-4AA9-9DBD-FD6C0AC84647}|TemsilciOrnegi\\TemsilciOrnegi.csproj|solutionrelative:temsilciornegi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kubra\\source\\repos\\TemsilciOrnegi\\TemsilciOrnegi\\Program.cs",
+              "RelativeDocumentMoniker": "TemsilciOrnegi\\Program.cs",
+              "ToolTip": "C:\\Users\\kubra\\source\\repos\\TemsilciOrnegi\\TemsilciOrnegi\\Program.cs",
+              "RelativeToolTip": "TemsilciOrnegi\\Program.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAQwFAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T17:44:30.095Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

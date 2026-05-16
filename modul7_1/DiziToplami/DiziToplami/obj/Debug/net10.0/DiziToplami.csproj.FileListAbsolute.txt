@@ -1,0 +1,14 @@
+C:\Users\kubra\source\repos\DiziToplami\DiziToplami\bin\Debug\net10.0\DiziToplami.exe
+C:\Users\kubra\source\repos\DiziToplami\DiziToplami\bin\Debug\net10.0\DiziToplami.deps.json
+C:\Users\kubra\source\repos\DiziToplami\DiziToplami\bin\Debug\net10.0\DiziToplami.runtimeconfig.json
+C:\Users\kubra\source\repos\DiziToplami\DiziToplami\bin\Debug\net10.0\DiziToplami.dll
+C:\Users\kubra\source\repos\DiziToplami\DiziToplami\bin\Debug\net10.0\DiziToplami.pdb
+C:\Users\kubra\source\repos\DiziToplami\DiziToplami\obj\Debug\net10.0\DiziToplami.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kubra\source\repos\DiziToplami\DiziToplami\obj\Debug\net10.0\DiziToplami.AssemblyInfoInputs.cache
+C:\Users\kubra\source\repos\DiziToplami\DiziToplami\obj\Debug\net10.0\DiziToplami.AssemblyInfo.cs
+C:\Users\kubra\source\repos\DiziToplami\DiziToplami\obj\Debug\net10.0\DiziToplami.csproj.CoreCompileInputs.cache
+C:\Users\kubra\source\repos\DiziToplami\DiziToplami\obj\Debug\net10.0\DiziToplami.dll
+C:\Users\kubra\source\repos\DiziToplami\DiziToplami\obj\Debug\net10.0\refint\DiziToplami.dll
+C:\Users\kubra\source\repos\DiziToplami\DiziToplami\obj\Debug\net10.0\DiziToplami.pdb
+C:\Users\kubra\source\repos\DiziToplami\DiziToplami\obj\Debug\net10.0\DiziToplami.genruntimeconfig.cache
+C:\Users\kubra\source\repos\DiziToplami\DiziToplami\obj\Debug\net10.0\ref\DiziToplami.dll

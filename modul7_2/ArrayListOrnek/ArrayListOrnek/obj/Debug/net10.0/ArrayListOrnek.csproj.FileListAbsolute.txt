@@ -1,0 +1,14 @@
+C:\Users\kubra\source\repos\ArrayListOrnek\ArrayListOrnek\bin\Debug\net10.0\ArrayListOrnek.exe
+C:\Users\kubra\source\repos\ArrayListOrnek\ArrayListOrnek\bin\Debug\net10.0\ArrayListOrnek.deps.json
+C:\Users\kubra\source\repos\ArrayListOrnek\ArrayListOrnek\bin\Debug\net10.0\ArrayListOrnek.runtimeconfig.json
+C:\Users\kubra\source\repos\ArrayListOrnek\ArrayListOrnek\bin\Debug\net10.0\ArrayListOrnek.dll
+C:\Users\kubra\source\repos\ArrayListOrnek\ArrayListOrnek\bin\Debug\net10.0\ArrayListOrnek.pdb
+C:\Users\kubra\source\repos\ArrayListOrnek\ArrayListOrnek\obj\Debug\net10.0\ArrayListOrnek.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kubra\source\repos\ArrayListOrnek\ArrayListOrnek\obj\Debug\net10.0\ArrayListOrnek.AssemblyInfoInputs.cache
+C:\Users\kubra\source\repos\ArrayListOrnek\ArrayListOrnek\obj\Debug\net10.0\ArrayListOrnek.AssemblyInfo.cs
+C:\Users\kubra\source\repos\ArrayListOrnek\ArrayListOrnek\obj\Debug\net10.0\ArrayListOrnek.csproj.CoreCompileInputs.cache
+C:\Users\kubra\source\repos\ArrayListOrnek\ArrayListOrnek\obj\Debug\net10.0\ArrayListOrnek.dll
+C:\Users\kubra\source\repos\ArrayListOrnek\ArrayListOrnek\obj\Debug\net10.0\refint\ArrayListOrnek.dll
+C:\Users\kubra\source\repos\ArrayListOrnek\ArrayListOrnek\obj\Debug\net10.0\ArrayListOrnek.pdb
+C:\Users\kubra\source\repos\ArrayListOrnek\ArrayListOrnek\obj\Debug\net10.0\ArrayListOrnek.genruntimeconfig.cache
+C:\Users\kubra\source\repos\ArrayListOrnek\ArrayListOrnek\obj\Debug\net10.0\ref\ArrayListOrnek.dll

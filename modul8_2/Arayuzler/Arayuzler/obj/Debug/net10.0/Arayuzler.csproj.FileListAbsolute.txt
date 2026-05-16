@@ -1,0 +1,14 @@
+C:\Users\kubra\source\repos\Arayuzler\Arayuzler\bin\Debug\net10.0\Arayuzler.exe
+C:\Users\kubra\source\repos\Arayuzler\Arayuzler\bin\Debug\net10.0\Arayuzler.deps.json
+C:\Users\kubra\source\repos\Arayuzler\Arayuzler\bin\Debug\net10.0\Arayuzler.runtimeconfig.json
+C:\Users\kubra\source\repos\Arayuzler\Arayuzler\bin\Debug\net10.0\Arayuzler.dll
+C:\Users\kubra\source\repos\Arayuzler\Arayuzler\bin\Debug\net10.0\Arayuzler.pdb
+C:\Users\kubra\source\repos\Arayuzler\Arayuzler\obj\Debug\net10.0\Arayuzler.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kubra\source\repos\Arayuzler\Arayuzler\obj\Debug\net10.0\Arayuzler.AssemblyInfoInputs.cache
+C:\Users\kubra\source\repos\Arayuzler\Arayuzler\obj\Debug\net10.0\Arayuzler.AssemblyInfo.cs
+C:\Users\kubra\source\repos\Arayuzler\Arayuzler\obj\Debug\net10.0\Arayuzler.csproj.CoreCompileInputs.cache
+C:\Users\kubra\source\repos\Arayuzler\Arayuzler\obj\Debug\net10.0\Arayuzler.dll
+C:\Users\kubra\source\repos\Arayuzler\Arayuzler\obj\Debug\net10.0\refint\Arayuzler.dll
+C:\Users\kubra\source\repos\Arayuzler\Arayuzler\obj\Debug\net10.0\Arayuzler.pdb
+C:\Users\kubra\source\repos\Arayuzler\Arayuzler\obj\Debug\net10.0\Arayuzler.genruntimeconfig.cache
+C:\Users\kubra\source\repos\Arayuzler\Arayuzler\obj\Debug\net10.0\ref\Arayuzler.dll
